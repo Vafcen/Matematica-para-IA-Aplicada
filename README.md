@@ -393,7 +393,7 @@ El Lab 5 ya trae la celda de importación. En el Lab 6 debes agregarla tú antes
 
 ---
 
-## ☁️ Alternativa sin instalar nada: Google Colab
+## 🚀 Alternativa sin instalar nada: Google Colab
 
 1. Abre [Google Colab](https://colab.research.google.com/) e inicia sesión con tu cuenta de Google.
 2. Ve a **Archivo → Subir cuaderno** y elige una guía de la carpeta `Guías/` de la materia.
@@ -403,7 +403,7 @@ Colab ya trae todas las librerías instaladas. Los archivos que subas al panel s
 
 ---
 
-## ✍️ Cómo trabajar las guías y autocorregirte
+## 🎯 Cómo trabajar las guías y autocorregirte
 
 - En Álgebra Lineal y Cálculo Diferencial, los problemas marcados con 📝 se resuelven con lápiz y papel, y los marcados con 💻/🐍, en Python.
 - Bajo cada pregunta hay celdas vacías según lo que se pide: una de **código** para los cálculos, una de **texto** para interpretaciones y justificaciones, o ambas cuando la pregunta pide calcular e interpretar. Si necesitas más espacio, agrega celdas con el botón **+** o con la tecla `B` (en modo comando).
@@ -420,7 +420,7 @@ Colab ya trae todas las librerías instaladas. Los archivos que subas al panel s
 
 ---
 
-## 🛠️ Problemas frecuentes
+## 🔧 Problemas frecuentes
 
 | Mensaje o síntoma | Causa | Solución |
 |---|---|---|
