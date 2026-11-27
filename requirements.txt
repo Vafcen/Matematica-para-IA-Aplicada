@@ -1,0 +1,23 @@
+# Dependencias para ejecutar los cuadernos de las 4 materias en Jupyter local
+# Instalar con:  pip install -r requirements.txt
+
+# Cálculo numérico y datos (pandas 2.x, igual que Google Colab)
+numpy>=1.26
+pandas>=2.0,<3.0
+openpyxl>=3.1
+
+# Cálculo simbólico, estadística y regresión
+sympy>=1.12
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.3
+
+# Gráficos y exploraciones interactivas
+matplotlib>=3.8
+seaborn>=0.13
+ipywidgets>=8.0
+
+# Entorno Jupyter
+jupyterlab>=4.0
+notebook>=7.0
+ipykernel>=6.0
